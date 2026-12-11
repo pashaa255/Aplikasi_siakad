@@ -11,6 +11,8 @@
         .sidebar .nav-link { color: #333; border-radius: 6px; margin-bottom: 4px; }
         .sidebar .nav-link.active { background-color: #3b49df; color: #fff; font-weight: 600; }
         .sidebar .nav-link:hover:not(.active) { background-color: #dfe4f2; }
+        /* Soal 2h: MK tanpa peserta ditampilkan sebagai baris abu-abu */
+        tr.baris-kosong td { background-color: #e9ecef !important; color: #6c757d !important; }
     </style>
 </head>
 <body>
@@ -31,6 +33,9 @@
                     <a class="nav-link <?= ($aktif ?? '') === 'mahasiswa' ? 'active' : '' ?>" href="<?= BASE_PATH ?>/mahasiswa">Mahasiswa</a>
                     <a class="nav-link <?= ($aktif ?? '') === 'dosen' ? 'active' : '' ?>" href="<?= BASE_PATH ?>/dosen">Dosen</a>
                     <a class="nav-link <?= ($aktif ?? '') === 'matakuliah' ? 'active' : '' ?>" href="<?= BASE_PATH ?>/matakuliah">Mata Kuliah</a>
+                    <div class="text-uppercase text-muted small fw-bold mt-3 mb-2">Akademik</div>
+                    <!-- Anggota 2: tambahkan menu KRS & Nilai di bawah baris ini -->
+                    <a class="nav-link <?= ($aktif ?? '') === 'statistik' ? 'active' : '' ?>" href="<?= BASE_PATH ?>/statistik">Statistik MK</a>
                 </nav>
             </aside>
 
